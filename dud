@@ -1,0 +1,4 @@
+# see "Directory of the Script"
+# at https://www.valvers.com/open-software/posix-shell-scripting/
+script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec sh "$script_dir/dud.bat"
